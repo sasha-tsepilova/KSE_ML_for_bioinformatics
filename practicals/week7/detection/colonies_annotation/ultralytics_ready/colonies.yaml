@@ -1,5 +1,6 @@
-path: C:/Users/user/Desktop/kse/practicals/kse-github/practicals/week7/detection/colonies_annotation/ultralytics_ready
+path: /Users/sasha/Desktop/KSE/ml/KSE_ML_for_bioinformatics/practicals/week7/detection/colonies_annotation/ultralytics_ready
 train: images/train
 val: images/val
+test: images/test
 names:
   0: colony
